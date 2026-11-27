@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "prompt": "Find a paper about retrieval-augmented generation published before 2021 with more than 500 citations.",
+    "expected_year_operator": "before",
+    "expected_year": 2021,
+    "expected_citation_operator": "min",
+    "expected_citation_count": 501,
+    "expected_found": null
+  },
+  {
+    "id": 2,
+    "prompt": "Find research on LLM agents for software engineering published after 2022 with at least 100 citations.",
+    "expected_year_operator": "after",
+    "expected_year": 2022,
+    "expected_citation_operator": "min",
+    "expected_citation_count": 100,
+    "expected_found": null
+  },
+  {
+    "id": 3,
+    "prompt": "Find a paper about transformer neural networks published in 2017 with at least 1000 citations.",
+    "expected_year_operator": "exact",
+    "expected_year": 2017,
+    "expected_citation_operator": "min",
+    "expected_citation_count": 1000,
+    "expected_found": null
+  },
+  {
+    "id": 4,
+    "prompt": "Find a paper on diffusion models published after 2021 with more than 100 citations.",
+    "expected_year_operator": "after",
+    "expected_year": 2021,
+    "expected_citation_operator": "min",
+    "expected_citation_count": 101,
+    "expected_found": null
+  },
+  {
+    "id": 5,
+    "prompt": "Find a research paper about reinforcement learning published before 2019.",
+    "expected_year_operator": "before",
+    "expected_year": 2019,
+    "expected_citation_operator": "any",
+    "expected_citation_count": null,
+    "expected_found": null
+  },
+  {
+    "id": 6,
+    "prompt": "Find a paper about autonomous AI agents using tools.",
+    "expected_year_operator": "any",
+    "expected_year": null,
+    "expected_citation_operator": "any",
+    "expected_citation_count": null,
+    "expected_found": null
+  },
+  {
+    "id": 7,
+    "prompt": "Find a machine learning paper from 2024 with fewer than 100 citations.",
+    "expected_year_operator": "exact",
+    "expected_year": 2024,
+    "expected_citation_operator": "max",
+    "expected_citation_count": 99,
+    "expected_found": null
+  },
+  {
+    "id": 8,
+    "prompt": "Find a paper about quantum machine learning published in 2027 with at least 1000000 citations.",
+    "expected_year_operator": "exact",
+    "expected_year": 2027,
+    "expected_citation_operator": "min",
+    "expected_citation_count": 1000000,
+    "expected_found": false
+  },
+  {
+    "id": 9,
+    "prompt": "Find a paper about graph neural networks published in 2022 with approximately 500 citations.",
+    "expected_year_operator": "exact",
+    "expected_year": 2022,
+    "expected_citation_operator": "approx",
+    "expected_citation_count": 500,
+    "expected_found": null
+  },
+  {
+    "id": 10,
+    "prompt": "Find something interesting about AI in software development.",
+    "expected_year_operator": "any",
+    "expected_year": null,
+    "expected_citation_operator": "any",
+    "expected_citation_count": null,
+    "expected_found": null
+  }
+]

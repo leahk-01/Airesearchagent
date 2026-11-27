@@ -1,0 +1,5 @@
+pydantic-ai-slim[google]
+pydantic
+httpx
+python-dotenv
+pytest
